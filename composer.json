@@ -1,0 +1,16 @@
+{
+    "name": "webber12/evocms-catalog-options",
+    "description": "Catalog options for evocms 3.x",
+    "autoload": {
+        "psr-4": {
+            "EvolutionCMS\\EvoCatalogOptions\\": "src"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "EvolutionCMS\\EvoCatalogOptions\\EvoCatalogOptionsServiceProvider"
+            ]
+        }
+    }
+}
